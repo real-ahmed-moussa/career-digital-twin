@@ -17,7 +17,7 @@ load_dotenv()
 
 # ── Model configuration ───────────────────────────────────────────────────────
 
-MODEL = "gpt-4o-mini"
+MODEL = "gpt-6-luna"
 
 # ── Pushover notifications ────────────────────────────────────────────────────
 
@@ -205,6 +205,7 @@ With this context, chat with the user — always staying in character as {self.n
         while not done:
             response = self.openai.chat.completions.create(
                 model=MODEL,
+                reasoning_effort="none",
                 messages=messages,
                 tools=TOOLS
             )

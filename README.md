@@ -4,7 +4,7 @@
 
 ## 📖 Overview
  - Implements a full RAG pipeline that ingests personal career documents — CV, LinkedIn profile, research papers, project descriptions, and blog posts — and serves them through an agentic chatbot on a personal website.
- - Built on OpenAI `gpt-4o-mini` for generation and `text-embedding-3-small` for embeddings, with ChromaDB as an ephemeral in-memory vector store for cosine similarity search.
+ - Built on OpenAI `gpt-6-luna` for generation and `text-embedding-3-small` for embeddings, with ChromaDB as an ephemeral in-memory vector store for cosine similarity search.
  - Deployed on HuggingFace Spaces via Gradio 5, providing a public URL without requiring any infrastructure management.
  - Extends a basic RAG chatbot with an agentic tool-use loop: two callable tools enable the agent to capture visitor contact details and log unanswered questions, both surfaced as real-time Pushover push notifications.
 
@@ -23,7 +23,7 @@ Researchers and engineers repeatedly field identical career questions from recru
 | Technology             | Purpose                                                                          |
 | ---------------------- | -------------------------------------------------------------------------------- |
 | `Python 3.10+`         | Core runtime language                                                            |
-| `OpenAI SDK`           | GPT-4o-mini for chat completions; text-embedding-3-small for document and query embeddings |
+| `OpenAI SDK`           | GPT-6 Luna for chat completions; text-embedding-3-small for document and query embeddings |
 | `ChromaDB`             | Ephemeral in-memory vector store with cosine similarity search over chunked documents |
 | `Gradio 5`             | Chat UI framework and HuggingFace Spaces deployment CLI                          |
 | `pypdf`                | Extracts text from PDF files (CV, LinkedIn export, research papers) during ingestion |
