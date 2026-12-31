@@ -105,4 +105,4 @@ In your Space settings → *Secrets*, add `OPENAI_API_KEY` (required), and optio
  - **Deployment:** Live on HuggingFace Spaces with a public URL, operational 24/7 without manual intervention or infrastructure overhead.
 
 ## 📝 License
-This project is shared for portfolio purposes only and may not be used for commercial purposes without permission.
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use needs my permission.
